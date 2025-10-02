@@ -766,7 +766,7 @@
           <h3 class="section-title">Method</h3>
       <select id="method" class="form-select">
         <option value="component">Component Method</option>
-        <option value="graphical">Graphical Method</option>
+        <option value="graphical">Polygon Method</option>
         <option value="parallelogram">Parallelogram Law</option>
         <option value="triangle">Triangle Law</option>
       </select>
